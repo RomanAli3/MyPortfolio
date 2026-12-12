@@ -10,7 +10,7 @@ import './App.css'
         "MindMate AI is an intelligent conversational assistant powered by the Gemini API. Designed for seamless and personalized interactions, it features secure user authentication and automatic chat history saving",
       tech: ["React.js","Gemini API Key", "Tailwind", "nodejs","express","mongodb"],
       image:
-        "/image/image.jpg",
+        "/image/image (1).jpg",
         liveDemo:"https://www.linkedin.com/posts/roman-ali-frontend_fullstackdevelopment-webdevelopment-mernstack-ugcPost-7523079273906135040-qcBY/"
 
     },
