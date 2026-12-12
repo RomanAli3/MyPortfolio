@@ -5,13 +5,13 @@ import './App.css'
   const projects = [
     {
       id: 1,
-     title: "Najmat Alarab Visa Agency",
+     title: "MindMate AI Chatbot",
       description:
-        "Clean and modern website for visa documents clearing service with responsive design.",
-      tech: ["React.js", "Tailwind", "Responsive UI"],
+        "MindMate AI is an intelligent conversational assistant powered by the Gemini API. Designed for seamless and personalized interactions, it features secure user authentication and automatic chat history saving",
+      tech: ["React.js","Gemini API Key", "Tailwind", "nodejs","express","mongodb"],
       image:
-        "/image/1.jpg",
-      liveDemo:"https://najmatalarabdocsclearing.com"
+        "/image/image.jpg",
+        liveDemo:"https://www.linkedin.com/posts/roman-ali-frontend_fullstackdevelopment-webdevelopment-mernstack-ugcPost-7523079273906135040-qcBY/"
 
     },
     {
@@ -37,19 +37,19 @@ import './App.css'
 
     {
       id: 4,
-      title: "Weather Web",
+      title: "Najmat Alarab Visa Agency",
       description:
-        "Real-time weather forecast webapp built with react and tailwind css.  ",
-      tech: ["React.js", "Tailwind", "Responsive UI",],
+        "Clean and modern website for visa documents clearing service with responsive design.",
+      tech: ["React.js", "Tailwind", "Responsive UI"],
       image:
-        "/image/Untitled2.jpg",
-      liveDemo:"https://react-weather-web.vercel.app/"
+        "/image/1.jpg",
+      liveDemo:"https://najmatalarabdocsclearing.com"
       },
       {
       id: 5,
       title: "Amazora Web",
       description:
-        "Clean and modern e comrence web.Focused on performance and shopping flow.",
+        "Clean and modern E-Commerce web.Focused on performance and shopping flow.",
       tech: ["Vue.js", "Tailwind", "Responsive UI"],
       image:
         "/image/amazora-teal.vercel.app_(iPad Pro).jpg",
@@ -57,13 +57,24 @@ import './App.css'
       },
       {
       id: 6,
-      title: "VideoHub",
+      title: "Video Hub",
       description:
         "Full Stack Video sharing website like youtube with user authentication,Dark & Light Mode,Video Upload & Playback,Profile Management, and responsive design.",
       tech: ["React.js", "Tailwind", "nodejs","express","mongodb"],
       image:
         "/image/2.jpg",
         liveDemo:"https://www.linkedin.com/posts/roman-ali-frontend_fullstackdevelopment-webdevelopment-mernstack-ugcPost-7523079273906135040-qcBY/"
+      },
+      ,
+      {
+      id: 7,
+        title: "Weather Web",
+      description:
+        "Real-time weather forecast webapp built with react and tailwind css.  ",
+      tech: ["React.js", "Tailwind", "Responsive UI",],
+      image:
+        "/image/Untitled2.jpg",
+      liveDemo:"https://react-weather-web.vercel.app/"
       },
   ];
 
@@ -134,7 +145,7 @@ import './App.css'
           </p>
 
           <h1 className="text-5xl md:text-7xl font-black leading-tight mb-6">
-            Hi,i am <br/><span className="text-purple-600">ROMAN ALI</span>
+            Hi,I am <br/><span className="text-purple-600">ROMAN ALI</span>
           </h1>
 
           <p className="text-purple-600 font-semibold text-2xl p-2">
@@ -205,7 +216,7 @@ import './App.css'
           <h2 className="text-4xl font-bold mb-6 text-purple-700">About Me</h2>
 
           <p className="text-gray-600 text-md leading-9">
-           Hi, I’m Roman Ali from Pakistan. I’m a Full Stack Web Developer passionate about building modern, responsive, and functional web applications using React.js, Vue.js, Node.js, Express.js, MongoDB, and Tailwind CSS. I’m a first year DIT student, continuing to expand my knowledge in Computer Science and Web Development.I enjoy turning ideas into real world projects and continuously improving my skills through building and learning.<br/>
+           Hi, I’m Roman Ali from Pakistan. I’m a Full Stack Web Developer passionate about building modern, responsive, and functional web applications using React.js, Vue.js, Node.js, Express.js, MongoDB, and Tailwind CSS. I’m a first year DIT student, continuing to expand my knowledge in Computer Science and Web Development. I enjoy turning ideas into real world projects and continuously improving my skills through building and learning.<br/>
 <strong className="text-purple-500">" Hard work beats talent when talent doesn’t work hard "</strong>
           </p>
         </div>
