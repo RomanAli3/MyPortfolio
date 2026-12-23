@@ -11,7 +11,7 @@ import './App.css'
       tech: ["React.js","Gemini API Key", "Tailwind", "nodejs","express","mongodb"],
       image:
         "/image/image (1).jpg",
-        liveDemo:"https://www.linkedin.com/posts/roman-ali-frontend_fullstackdevelopment-webdevelopment-mernstack-ugcPost-7523079273906135040-qcBY/"
+        liveDemo:"https://lnkd.in/p/d7hG8UZT"
 
     },
     {
