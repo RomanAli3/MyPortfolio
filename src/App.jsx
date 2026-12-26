@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { FaWhatsapp } from "react-icons/fa";
 import Typewriter from "typewriter-effect";
 import './App.css'
  function App() {
@@ -101,6 +102,8 @@ import './App.css'
      {icon:"fab fa-instagram",title:"Instagram",Link:"https://www.instagram.com/roman_ali9/"},
      {icon:"fas fa-briefcase",title:"Fiverr",Link:"https://www.fiverr.com/s/mmYeqmR"},
      {icon:"fab fa-github",title:"Github",Link:"https://github.com/RomanAli3"},
+     {icon:"fab fa-whatsapp",title:"Whatsapp",Link:"https://wa.me/923219239412?text=Hi%2C%20im%20a%20website%20developer"}
+
     ]
 
   const fadeUp = {
@@ -330,7 +333,7 @@ import './App.css'
           </div>
         </div>
       </motion.section>
-
+    
       {/* Footer */}
       <footer className="border-t border-purple-100 py-8 text-center text-gray-500">
         © 2026 All Rights Reserved.
