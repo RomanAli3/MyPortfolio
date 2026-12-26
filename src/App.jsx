@@ -5,7 +5,28 @@ import './App.css'
   const projects = [
     {
       id: 1,
-     title: "MindMate AI Chatbot",
+      title: "Najmat Alarab Visa Agency ",
+      isClient: true,
+      description:
+        "Clean and modern website for visa documents clearing service with responsive design.",
+      tech: ["React.js", "Tailwind", "Responsive UI"],
+      image:
+        "/image/1.jpg",
+      liveDemo:"https://najmatalarabdocsclearing.com"
+    },
+    {
+      id: 2,
+      title: "Video Hub",
+      description:
+        "Full Stack Video sharing website like youtube with user authentication,Dark & Light Mode,Video Upload & Playback,Profile Management, and responsive design.",
+      tech: ["React.js", "Tailwind", "nodejs","express","mongodb"],
+      image:
+        "/image/2.jpg",
+        liveDemo:"https://www.linkedin.com/posts/roman-ali-frontend_fullstackdevelopment-webdevelopment-mernstack-ugcPost-7523079273906135040-qcBY/"
+      },
+      {
+      id: 3,
+    title: "MindMate AI Chatbot",
       description:
         "MindMate AI is an intelligent conversational assistant powered by the Gemini API. Designed for seamless and personalized interactions, it features secure user authentication and automatic chat history saving",
       tech: ["React.js","Gemini API Key", "Tailwind", "nodejs","express","mongodb"],
@@ -13,37 +34,18 @@ import './App.css'
         "/image/image (1).jpg",
         liveDemo:"https://lnkd.in/p/d7hG8UZT"
 
-    },
+      },
+
     {
-      id: 2,
-      title: "Be My Courier Dashboard",
+      id: 4,
+  title: "Be My Courier Dashboard",
       description:
         "Clean and modern dashboard frontend with reusable components.",
       tech: ["React.js", "Tailwind", "Responsive UI","Dashboard"],
       image:
         "/image/Untitled.jpg",
       liveDemo:"https://be-my-courier.vercel.app/"
-      },
-      {
-      id: 3,
-       title: "ForageBoard Web",
-      description:
-        "A sleek, responsive web dashboard designed to help users manage tasks and data efficiently. Features Dark/Light mode toggle and a clean interface.",
-      tech: ["Vue.js", "Tailwind", "Responsive UI"],
-      image:
-        "/image/12.jpg",
-        liveDemo:"https://forge-board.vercel.app/"
-      },
 
-    {
-      id: 4,
-      title: "Najmat Alarab Visa Agency",
-      description:
-        "Clean and modern website for visa documents clearing service with responsive design.",
-      tech: ["React.js", "Tailwind", "Responsive UI"],
-      image:
-        "/image/1.jpg",
-      liveDemo:"https://najmatalarabdocsclearing.com"
       },
       {
       id: 5,
@@ -57,13 +59,13 @@ import './App.css'
       },
       {
       id: 6,
-      title: "Video Hub",
+      title: "ForageBoard Web",
       description:
-        "Full Stack Video sharing website like youtube with user authentication,Dark & Light Mode,Video Upload & Playback,Profile Management, and responsive design.",
-      tech: ["React.js", "Tailwind", "nodejs","express","mongodb"],
+        "A sleek, responsive web dashboard designed to help users manage tasks and data efficiently. Features Dark/Light mode toggle and a clean interface.",
+      tech: ["Vue.js", "Tailwind", "Responsive UI"],
       image:
-        "/image/2.jpg",
-        liveDemo:"https://www.linkedin.com/posts/roman-ali-frontend_fullstackdevelopment-webdevelopment-mernstack-ugcPost-7523079273906135040-qcBY/"
+        "/image/12.jpg",
+        liveDemo:"https://forge-board.vercel.app/"
       },
       ,
       {
@@ -145,7 +147,7 @@ import './App.css'
           </p>
 
           <h1 className="text-5xl md:text-7xl font-black leading-tight mb-6">
-            Hi,I am <br/><span className="text-purple-600">ROMAN ALI</span>
+            Hi, I am <br/><span className="text-purple-600">ROMAN ALI</span>
           </h1>
 
           <p className="text-purple-600 font-semibold text-2xl p-2">
@@ -242,7 +244,15 @@ import './App.css'
                 alt={project.title}
                 className="h-74 w-full "
               />
+           
+
               <div className="p-6">
+                   {project.isClient && (
+  <span className="inline-flex  items-center gap-2 mb-2 px-3 py-1 rounded-full bg-green-100 text-green-700 text-xs font-semibold">
+    <span className="w-2 h-2 rounded-full bg-green-500" />
+    Client Project
+  </span>
+)}
                 <h3 className="text-2xl font-bold mb-3">{project.title}</h3>
                 <p className="text-gray-600 mb-5">{project.description}</p>
 
